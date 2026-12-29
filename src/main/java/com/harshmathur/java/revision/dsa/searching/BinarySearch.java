@@ -1,4 +1,4 @@
-package com.harshmathur.dsa.searching;
+package com.harshmathur.java.revision.dsa.searching;
 
 
 public class BinarySearch {
